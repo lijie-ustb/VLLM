@@ -1,0 +1,19 @@
+# 本地学习资料（不推送到 GitHub）
+资料/
+
+# Python 缓存与临时文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# 日志与环境
+*.log
+.venv/
+venv/
+.env
+
+# 系统文件
+.DS_Store
+Thumbs.db
